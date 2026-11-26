@@ -12,6 +12,11 @@ I build practical full-stack applications and AI-powered tools, with a focus on 
 
 ## 🚀 Featured Projects
 
+### 🌐 Personal Developer Portfolio
+Designed and built a responsive, dark-premium personal portfolio to showcase my projects, technical skills, experience, and resume. Built with **Next.js, TypeScript, and Tailwind CSS**, and deployed on Vercel.
+
+[🔗 Live Portfolio](https://portfolio-one-sandy-8c1abef4bh.vercel.app) · [📦 Repository](https://github.com/abirmondal7864/portfolio)
+
 ### 🤖 AI Career Copilot
 AI-powered career assistant for resume analysis, career readiness, skill-gap identification, and personalized guidance.
 
